@@ -1,0 +1,10 @@
+# Match the versions used to produce the Stage 2 joblib artifacts.
+catboost==1.2.10
+fastapi==0.138.1
+joblib==1.5.3
+numpy==2.4.1
+pandas==2.3.3
+pydantic==2.13.4
+python-dotenv==1.2.2
+scikit-learn==1.8.0
+uvicorn==0.49.0

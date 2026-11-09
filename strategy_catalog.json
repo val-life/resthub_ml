@@ -1,0 +1,105 @@
+{
+  "Feeling": [
+    {
+      "strat_code": "101",
+      "strat_name": "Emotion Surfing",
+      "strat_desc": "Becoming more present and mindful to your emotions. Bring your complete attention to your experience in the present moment. You can search for clues through three channels - your thoughts, behavior, and body. Don't judge yourself for having specific emotions or thoughts (good or bad). Accept yourself and your experiences in the present moment; allow yourself to be where you already are, without attempting to change it or make it go away. Seeing a thought or emotion for what it is: just a thought or emotion, rather treating it as fact."
+    },
+    {
+      "strat_code": "102",
+      "strat_name": "Feelings List/Feelings Wheel",
+      "strat_desc": "Attempt to identify your emotions in the moment. Accurately identifying your feelings and emotions allows you to manage them, make informed decisions about what to do next, and communicate them to others."
+    },
+    {
+      "strat_code": "103",
+      "strat_name": "Emotion Intensity Rating Scale",
+      "strat_desc": "Notice the intensity of your emotions. Understanding how much distress you are experiencing informs whether and how you should take action and how to communicate your feelings to other people."
+    },
+    {
+      "strat_code": "104",
+      "strat_name": "Feelings Monitoring Form",
+      "strat_desc": "Begin to notice patterns in your emotions. We all have patterns in how we feel about different situations and how to respond to those feelings. Being aware of your feeling patterns will help build new and effective ways to manage them."
+    },
+    {
+      "strat_code": "105",
+      "strat_name": "Something Just for Me Planner",
+      "strat_desc": "It is important to make plans to take care of ourselves. Make one commitment to do something just for you each day. It can be anything that supports your wellbeing, big or small."
+    }
+  ],
+  "Body": [
+    {
+      "strat_code": "106",
+      "strat_name": "Selfcare Basics",
+      "strat_desc": "Identifying more healthy coping strategies can help break the cycle of using poor health behaviors to cope with our emotions. Stress and lack of attention to your body can influence your mood. These include hunger, thirst, inadequate rest, illness, discomfort/pain, poor hygiene, or physical inactivity. Routine refueling of your body can help improve your mood. Treat your body well with a good diet, adequate sleep, regular exercise, and other healthy behaviors. Physical comfort supports our overall wellbeing. When possible, notice your response to temperature, clothing, color/textures, sound/noise, or clutter. Small changes in your surroundings can increase serenity and positive emotions."
+    },
+    {
+      "strat_code": "107",
+      "strat_name": "Focused Breathing Exercise",
+      "strat_desc": "One approach to managing distressing feelings involves decreasing your physiological arousal using your breathing. When people are in an aroused state, they tend to breathe from their chest and to breathe more quickly. The aim of this exercise is to slow down your breathing, which will lead to a decrease in anxiety. It can also be used to manage states of irritation or anger and as a meditative tool for feeling calm and grounded."
+    },
+    {
+      "strat_code": "108",
+      "strat_name": "Using Senses to Soothe",
+      "strat_desc": "This strategy helps you take a pause and redirect distressing feelings through reconnecting with your physical environment. By identifying things in your surrounding environment that can help soothe your emotions now, you will be more ready to reach out for these things when negative emotions arise."
+    },
+    {
+      "strat_code": "109",
+      "strat_name": "Progressive Muscle Relaxation",
+      "strat_desc": "Try this simple exercise, which may be especially good for those who have difficulties staying in the present moment. It is also recommended for managing chronic pain or fatigue. You'll be alternately tensing and relaxing specific groups of muscles. After tension, you will practice letting the tension go and the muscle will be more relaxed than prior to the tensing. Concentrate on the feel of the muscles, specifically the difference between tension and relaxation. In time, you will learn to recognize tension in any specific muscle and be able to let it go more easily."
+    }
+  ],
+  "Thought": [
+    {
+      "strat_code": "110",
+      "strat_name": "Evidence Technique",
+      "strat_desc": "We need to become aware of our unhelpful thoughts or thinking patterns before we can start to change them. This exercise helps identify any faulty or unhelpful thoughts or, and explore other ways of looking at the situation. The aim of this technique is not to 'think happy thoughts' or to replace your negative thoughts with positive ones. Instead, the goal is to overcome any biases to think more accurately."
+    },
+    {
+      "strat_code": "111",
+      "strat_name": "Thought Shifting",
+      "strat_desc": "Sometimes, it is helpful to temporarily shift your attention away from negative thoughts rather than focusing on them. This is especially helpful in situations where there are no clear or immediate answers or solutions. By engaging your mind in other things, you are also allowing yourself to 'cool off' until your distress is at a reasonable level so that you can think more clearly and act appropriately."
+    },
+    {
+      "strat_code": "112",
+      "strat_name": "Positive Imagery",
+      "strat_desc": "The positive information you're thinking about is relayed to your body and can help balance out your physical responses to negative thoughts. All that's required is your imagination."
+    },
+    {
+      "strat_code": "113",
+      "strat_name": "Remind and Reframe",
+      "strat_desc": "Give yourself reminders to help you identify, accept, and reframe your negative thoughts into more helpful, accurate, and meaningful ones. With regular practice, new and more balanced ways of thinking will develop over time."
+    },
+    {
+      "strat_code": "114",
+      "strat_name": "My Affirmations",
+      "strat_desc": "The things you say to yourself matter. Affirmations are short positive self-statements that can help brighten your outlook to the world when you say them to yourself. Giving yourself affirming messages and repeating them regularly, especially during challenging times, can help you feel more hopeful, able, and ready to face the future."
+    }
+  ],
+  "Behaviour": [
+    {
+      "strat_code": "115",
+      "strat_name": "Take a break and Time Out",
+      "strat_desc": "Allow yourself to take a break from a stressful situation until your emotional intensity has decreased and you are less upset. This is a deliberate choice to take a break, not avoidance."
+    },
+    {
+      "strat_code": "116",
+      "strat_name": "Slow Down",
+      "strat_desc": "Some situations can trigger our emotions; they can happen quickly and automatically. In those moments, it is common to try to respond immediately, but those actions are often done in the heat of the moment and may not be helpful to the situation. Slowing down is a self-regulation skill that takes practice and improves over time. It allows you to become more thoughtful, reflective, and self-aware, especially in moments when you are under pressure. It also offers an opportunity to learn that you don't always have to act on your emotions immediately, and that you always have a choice in how you want to respond."
+    },
+    {
+      "strat_code": "117",
+      "strat_name": "Opposite Actions",
+      "strat_desc": "We all have patterns in how we behave when we have certain emotions, and some may not be helpful or healthy. Noticing your urges or unhelpful behaviors can help you replace them with more positive and healthy ones."
+    },
+    {
+      "strat_code": "118",
+      "strat_name": "Seek Support",
+      "strat_desc": "We will all face challenges that are difficult or overwhelming, and it is important to know that you don't have to face them alone. Finding the right support isn't always easy, especially when you are not feeling your best. Some people may also feel uncomfortable or hesitate sharing their problems with others. But remember, you always deserve kindness, care, and support."
+    },
+    {
+      "strat_code": "119",
+      "strat_name": "Pleasurable Activities",
+      "strat_desc": "Routinely engage in meaningful and pleasant activities to increase your enjoyment. When distressed, use pleasant activities to improve your mood."
+    }
+  ]
+}

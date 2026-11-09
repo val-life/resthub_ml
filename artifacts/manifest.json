@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "bundle_type": "inference_runtime",
+  "model_version": "stage1_73_full_data+stage2_latest",
+  "score_semantics": "Hybrid scores are the mean of content and collaborative within-family percentile ranks. They are ranking signals, not calibrated probabilities.",
+  "artifacts": {
+    "content_models": "content_models.joblib",
+    "neighbor_store": "neighbor_store.joblib",
+    "stage1_model": "stage1_family_counts.cbm"
+  },
+  "artifact_sha256": {
+    "content_models.joblib": "e2d94e931793336207adf439e8ac2d4679b0076d9afba9bcbbae92fb963a0ee0",
+    "neighbor_store.joblib": "cc875a83a0a514f4210e5f4ba4b17f706d74e1d9edccac135f17729f2e541f4e",
+    "stage1_family_counts.cbm": "0d6e06a4086a54f56648b853b0da741c40ba33b70203693e0a3ac04df8ac8c9b"
+  },
+  "software": {
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.8.0",
+    "catboost": "1.2.10",
+    "joblib": "1.5.3"
+  }
+}

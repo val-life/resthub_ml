@@ -62,3 +62,5 @@ The legacy response field `recommended_strategies[].probability` contains a hybr
 ## Dependency pins
 
 `requirements.txt` pins the library versions used to create the joblib artifacts. Keep those versions aligned with the artifact manifest when rebuilding the deployment image.
+
+The Docker build separately pins pip, setuptools, wheel, and jaraco.context to versions that address the packaging-tool findings from the image scan. These tools are upgraded before the application dependencies are installed.

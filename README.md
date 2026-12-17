@@ -63,4 +63,4 @@ The legacy response field `recommended_strategies[].probability` contains a hybr
 
 `requirements.txt` pins the library versions used to create the joblib artifacts. Keep those versions aligned with the artifact manifest when rebuilding the deployment image.
 
-The Docker build separately pins pip, setuptools, wheel, and jaraco.context to versions that address the packaging-tool findings from the image scan. These tools are upgraded before the application dependencies are installed.
+The Docker build pins `python:3.11.18-slim-trixie`, runs `apt-get dist-upgrade -y -V` to apply Debian security updates before installing `libgomp1`, removes `pip`, `setuptools`, `wheel`, and `ensurepip` after installing `requirements.txt`, and runs as non-root `10001:0`.
